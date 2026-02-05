@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>QR Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <h1>Generador de Códigos QR</h1>
+
+    <div class="controls">
+        <input type="text" id="urlInput" placeholder="https://ejemplo.com" />
+
+        <label>
+            Imagen central (opcional):
+            <input type="file" id="logoInput" accept="image/png" />
+        </label>
+
+        <label>
+            Tipo de módulos:
+            <select id="dotsStyle">
+                <option value="square">Cuadrados</option>
+                <option value="dots">Circulares</option>
+            </select>
+        </label>
+
+        <label>
+            Esquinas:
+            <select id="cornersStyle">
+                <option value="square">Cuadradas</option>
+                <option value="extra-rounded">Redondeadas</option>
+                <option value="dot">Circulares</option>
+            </select>
+        </label>
+
+        <button id="generateBtn">Generar QR</button>
+
+        <div class="export">
+            <button id="downloadPng">Descargar PNG</button>
+            <button id="downloadSvg">Descargar SVG</button>
+        </div>
+    </div>
+
+    <div id="qrContainer"></div>
+
+    <!-- Librería QR -->
+    <script src="https://unpkg.com/qr-code-styling/lib/qr-code-styling.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
